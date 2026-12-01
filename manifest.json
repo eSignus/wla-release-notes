@@ -11,6 +11,30 @@
   "releases": [
     {
       "version": "1.0.0",
+      "buildNumber": 112,
+      "commit": "1c475cc28b265df5683b01cd17cfc24d3c674cc3",
+      "date": "2026-12-01",
+      "notes": {
+        "en": [
+          "The app now launches correctly on iOS 27.",
+          "\"Add wallet\" now offers exactly the networks your existing wallets are on for a coin, including ones automatically discovered but not yet in the coin list.",
+          "Settings → Seeds now keeps each card's row fixed at the top while its seeds scroll beneath it.",
+          "Order backup card's \"Start verification\" button now stays disabled until you choose a verification method.",
+          "Scanning your card on iOS no longer shows anything behind the system's own NFC sheet, for a cleaner scan.",
+          "Face ID and fingerprint unlock prompts now offer a properly labeled \"Try other method\" option, and Classic sign-up's password field no longer appears before its account-type dialog has closed."
+        ],
+        "es": [
+          "La app ahora se inicia correctamente en iOS 27.",
+          "\"Añadir billetera\" ahora ofrece exactamente las redes en las que están tus billeteras existentes de una moneda, incluidas las descubiertas automáticamente que aún no están en la lista de monedas.",
+          "Ajustes → Semillas ahora mantiene fija en la parte superior la fila de cada tarjeta mientras sus semillas se desplazan debajo.",
+          "El botón \"Iniciar verificación\" de Pedir tarjeta de respaldo ahora permanece deshabilitado hasta que eliges un método de verificación.",
+          "Escanear tu tarjeta en iOS ya no muestra nada debajo de la hoja de NFC del sistema, para un escaneo más limpio.",
+          "Los avisos de Face ID y huella ahora ofrecen una opción \"Probar otro método\" correctamente traducida, y el campo de contraseña del alta Classic ya no aparece antes de que se cierre su diálogo de tipo de cuenta."
+        ]
+      }
+    },
+    {
+      "version": "1.0.0",
       "buildNumber": 111,
       "commit": "0f691a8d91d0358a30937d5b4959896ffa796577",
       "date": "2026-11-28",
