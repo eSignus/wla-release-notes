@@ -11,6 +11,34 @@
   "releases": [
     {
       "version": "1.0.0",
+      "buildNumber": 113,
+      "commit": "fb7ee07524ffbe3bf2a24c91e024f721c6ccf06e",
+      "date": "2026-12-02",
+      "notes": {
+        "en": [
+          "WalletConnect connections now only grant and sign for networks the app actually supports, refusing requests on any chain it doesn't recognize.",
+          "A WalletConnect connection now shows every network it holds and the network of its most recent request, lets a dApp switch to any of those networks, and signs with the correct wallet for each request even when more than one wallet shares the same address.",
+          "A WalletConnect transaction request on a network where you don't have a wallet now tells you exactly which wallet to add.",
+          "WalletConnect error messages are now clearly visible in light mode, and a transaction's amount and fee show \"—\" instead of \"0.00\" until they're known.",
+          "Ordering a backup card now sends and verifies real email and phone confirmation codes at each step, with Resend working correctly.",
+          "Buy now starts from your phone's own region setting, asking for your location only when the phone has none.",
+          "Buy shows a proper error screen when no quotes can be found, matches the currency badge to your selected currency, and opens the country picker with your detected country already selected.",
+          "Send, Swap, Earn and Qearn's bottom button now stays above the keyboard instead of being hidden behind it."
+        ],
+        "es": [
+          "Las conexiones de WalletConnect ahora solo conceden acceso y firman para redes que la app realmente admite, rechazando solicitudes en cualquier red que no reconoce.",
+          "Una conexión de WalletConnect ahora muestra todas las redes que tiene y la red de su solicitud más reciente, permite que una dApp cambie a cualquiera de esas redes, y firma con la billetera correcta para cada solicitud incluso cuando varias billeteras comparten la misma dirección.",
+          "Una solicitud de transacción de WalletConnect en una red donde no tienes billetera ahora te indica exactamente cuál añadir.",
+          "Los mensajes de error de WalletConnect ahora se ven con claridad en modo claro, y el importe y la comisión de una transacción muestran \"—\" en lugar de \"0,00\" hasta que se conocen.",
+          "Pedir una tarjeta de respaldo ahora envía y verifica códigos reales de confirmación por email y teléfono en cada paso, con el reenvío funcionando correctamente.",
+          "Comprar ahora empieza desde la región configurada en tu teléfono, pidiendo tu ubicación solo cuando el teléfono no tiene ninguna.",
+          "Comprar muestra una pantalla de error adecuada cuando no se encuentran cotizaciones, ajusta la insignia de moneda a la que has seleccionado, y abre el selector de país con tu país detectado ya elegido.",
+          "El botón inferior de Enviar, Intercambiar, Earn y Qearn ahora permanece por encima del teclado en lugar de quedar oculto detrás de él."
+        ]
+      }
+    },
+    {
+      "version": "1.0.0",
       "buildNumber": 112,
       "commit": "1c475cc28b265df5683b01cd17cfc24d3c674cc3",
       "date": "2026-12-01",
