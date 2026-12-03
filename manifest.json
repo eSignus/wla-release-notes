@@ -11,6 +11,28 @@
   "releases": [
     {
       "version": "1.0.0",
+      "buildNumber": 114,
+      "commit": "b7b1f06126dc8d29b64ab38fa2787a5ae319e4fc",
+      "date": "2026-12-03",
+      "notes": {
+        "en": [
+          "Transaction Server requests now carry a signature from the device's own attested Build38 key, adding another layer of protection for every signed request.",
+          "Card health now shows \"Unknown\" instead of \"Damage\" when a card's status couldn't be read, matching what a support ticket says about the same card.",
+          "The Token and Wallet overview screens' card spacing, selector inset and network chip placement now match the design exactly.",
+          "The price chart on Token and Wallet overviews no longer has its lowest point cut off at the bottom of the frame.",
+          "An email address entered during account activation is now sent exactly as typed, with any stray leading or trailing space removed."
+        ],
+        "es": [
+          "Las solicitudes al Transaction Server ahora llevan una firma de la clave Build38 certificada del propio dispositivo, añadiendo una capa más de protección a cada solicitud firmada.",
+          "El estado de la tarjeta ahora muestra \"Desconocida\" en lugar de \"Dañada\" cuando no se pudo leer su estado, igual que indica un ticket de soporte sobre esa misma tarjeta.",
+          "El espaciado de las tarjetas, el margen del selector y la posición del chip de red en las pantallas de resumen de Token y Billetera ahora coinciden exactamente con el diseño.",
+          "El gráfico de precio en los resúmenes de Token y Billetera ya no tiene su punto más bajo cortado en la parte inferior del marco.",
+          "Un correo electrónico introducido durante la activación de la cuenta ahora se envía exactamente como se escribió, sin ningún espacio accidental al principio o al final."
+        ]
+      }
+    },
+    {
+      "version": "1.0.0",
       "buildNumber": 113,
       "commit": "fb7ee07524ffbe3bf2a24c91e024f721c6ccf06e",
       "date": "2026-12-02",
