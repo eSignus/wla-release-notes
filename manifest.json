@@ -11,6 +11,22 @@
   "releases": [
     {
       "version": "1.0.0",
+      "buildNumber": 115,
+      "commit": "b91ee5d6f76124a809443f528d49aa77793cd780",
+      "date": "2026-12-04",
+      "notes": {
+        "en": [
+          "Send's Set amount screen now lets you type the amount in your local currency instead of the coin, with a tap to switch back — the amount you sign is always the exact crypto figure either way.",
+          "Send's available and remaining balance lines now also show the amount's equivalent in the other currency."
+        ],
+        "es": [
+          "La pantalla \"Introducir importe\" de Enviar ahora te permite escribir el importe en tu moneda local en lugar de la criptomoneda, con un toque para volver atrás — el importe que firmas es siempre la cifra exacta en cripto en ambos casos.",
+          "Las líneas de saldo disponible y restante de Enviar ahora también muestran el equivalente del importe en la otra moneda."
+        ]
+      }
+    },
+    {
+      "version": "1.0.0",
       "buildNumber": 114,
       "commit": "b7b1f06126dc8d29b64ab38fa2787a5ae319e4fc",
       "date": "2026-12-03",
