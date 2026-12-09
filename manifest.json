@@ -11,6 +11,22 @@
   "releases": [
     {
       "version": "1.0.0",
+      "buildNumber": 116,
+      "commit": "346957c207e99c12ef827dd6a0d8f739f028b065",
+      "date": "2026-12-09",
+      "notes": {
+        "en": [
+          "Earn's action button on an AAVE or Yo position now reads \"Supply\", matching the design (QUBIC positions keep \"Lock\").",
+          "The Derivation path screen's row is now a full tappable row, so tapping anywhere on it copies the path, not just a small button."
+        ],
+        "es": [
+          "El botón de acción de Earn en una posición de AAVE o Yo ahora dice \"Depositar\", igual que el diseño (las posiciones de QUBIC mantienen \"Bloquear\").",
+          "La fila de la pantalla de ruta de derivación ahora es una fila completa pulsable, así que tocar en cualquier parte copia la ruta, no solo un botón pequeño."
+        ]
+      }
+    },
+    {
+      "version": "1.0.0",
       "buildNumber": 115,
       "commit": "b91ee5d6f76124a809443f528d49aa77793cd780",
       "date": "2026-12-04",
