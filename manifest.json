@@ -11,6 +11,24 @@
   "releases": [
     {
       "version": "1.0.0",
+      "buildNumber": 117,
+      "commit": "98f562462700d44d2a57167d549310baf6af40d3",
+      "date": "2026-12-10",
+      "notes": {
+        "en": [
+          "Buy now shows its error screen with a retry when payment methods can't be loaded for your country, instead of saying none are available.",
+          "A request that can't verify your device now retries automatically, and if it still can't, shows a clear message explaining what to check (date, time and app version) instead of a generic one.",
+          "The app now starts faster and more reliably, with sign-in no longer timing out on some Android devices."
+        ],
+        "es": [
+          "Ahora Comprar muestra su pantalla de error con reintento cuando los métodos de pago no se pueden cargar para tu país, en lugar de decir que no hay ninguno disponible.",
+          "Una solicitud que no puede verificar tu dispositivo ahora se reintenta automáticamente, y si sigue sin poder hacerlo, muestra un mensaje claro con qué comprobar (fecha, hora y versión de la app) en lugar de uno genérico.",
+          "La app ahora arranca más rápido y de forma más fiable, sin que el inicio de sesión se agote por tiempo en algunos dispositivos Android."
+        ]
+      }
+    },
+    {
+      "version": "1.0.0",
       "buildNumber": 116,
       "commit": "346957c207e99c12ef827dd6a0d8f739f028b065",
       "date": "2026-12-09",
