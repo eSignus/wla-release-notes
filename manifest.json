@@ -11,6 +11,20 @@
   "releases": [
     {
       "version": "1.0.0",
+      "buildNumber": 118,
+      "commit": "9f44b9ad2465c6993a6119725b65d7dc8ff19c1c",
+      "date": "2026-12-14",
+      "notes": {
+        "en": [
+          "Behind-the-scenes security and reliability refinements, so the app keeps running smoothly."
+        ],
+        "es": [
+          "Mejoras internas de seguridad y fiabilidad, para que la app siga funcionando con la misma fluidez."
+        ]
+      }
+    },
+    {
+      "version": "1.0.0",
       "buildNumber": 117,
       "commit": "98f562462700d44d2a57167d549310baf6af40d3",
       "date": "2026-12-10",
